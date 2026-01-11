@@ -15,31 +15,33 @@ const badgesText = [
 
 export const HelpSection = () => {
   return (
-    <section className="w-full bg-[#F7F6F2] mt-10">
-      <div className=" flex flex-col items-center justify-center gap-4 py-8">
+    <section id="services" className="w-full bg-[#F7F6F2]">
+      <div className="flex flex-col items-center justify-centergap-4 md:gap-6 py-8 md:py-12">
         <InfoText
           badgeText="SERVIÇOS"
           title="Como Posso Ajudar"
           description="Ofereço atendimento psicológico adaptado às suas necessidades, seja online ou presencial, com foco no seu bem-estar."
         />
 
-        <div className="flex gap-16">
+        <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 lg:gap-16 w-full max-w-7xl px-4 md:px-8">
           <ServiceCard isOnline icon={<TvMinimal color="#FCFAF8" />} />
           <ServiceCard icon={<MapPin color="#FCFAF8" />} />
         </div>
 
-        <div className="flex items-center justify-center flex-col">
-          <h5 className="text-[20px] text-[#29303D] font-bold mt-16">
+        <div className="flex items-center justify-center flex-col w-full max-w-4xl px-4 md:px-8">
+          <h5 className="text-lg md:text-xl lg:text-2xl text-[#29303D] font-bold mt-12 md:mt-16 mb-4 md:mb-6">
             Áreas de Atuação
           </h5>
 
-          <div>
+          <div className="flex flex-wrap items-center justify-center gap-3 md:gap-4">
             {badgesText.map((text) => (
               <div
                 key={text}
-                className="px-2.5 py-1 rounded-3xl border border-[#E7E2DA] text-center bg-[#FCFAF8] w-max mt-4 mr-4 inline-block"
+                className="px-3 md:px-4 py-1.5 md:py-2 rounded-3xl border border-[#E7E2DA] text-center bg-[#FCFAF8]"
               >
-                <p>{text}</p>
+                <p className="text-xs md:text-sm text-[#29303D] whitespace-nowrap">
+                  {text}
+                </p>
               </div>
             ))}
           </div>

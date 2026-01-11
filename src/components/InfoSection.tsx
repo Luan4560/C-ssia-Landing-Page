@@ -31,15 +31,15 @@ const cards = [
 
 export const InfoSection = () => {
   return (
-    <section className="w-full bg-[#FCFAF8]">
-      <div className=" flex flex-col items-center justify-center gap-4 py-8">
+    <section id="approach" className="w-full bg-[#FCFAF8] ">
+      <div className="flex flex-col items-center justify-center gap-4 md:gap-6 py-8 md:py-12 lg:py-16">
         <InfoText
           title="Terapia Cognitivo-Comportamental"
           description="A TCC é uma abordagem terapêutica cientificamente comprovada que trabalha a conexão entre pensamentos, emoções e comportamentos, promovendo mudanças duradouras e significativas."
           badgeText="MINHA ABORDAGEM"
         />
 
-        <div className="w-max- grid grid-cols-4 items-center justify-center gap-11 py-8 ">
+        <div className="w-full max-w-7xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 items-stretch justify-center gap-4 md:gap-6 lg:gap-11 py-4 md:py-6 lg:py-8 px-4 md:px-8">
           {cards.map((card) => (
             <CardIcon
               key={card.title}

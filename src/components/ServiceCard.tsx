@@ -6,45 +6,54 @@ interface ServiceCardProps {
 
 export const ServiceCard = ({ icon, isOnline }: ServiceCardProps) => {
   return (
-    <div className=" w-140 rounded-xl p-8 bg-[#FCFAF8] shadow-sm flex flex-col gap-4 mt-10 ">
-      <div className="w-12 h-12 rounded-2xl bg-[#568F73] flex items-center justify-center">
+    <div className="w-full max-w-md md:max-w-lg lg:max-w-xl rounded-xl p-6 md:p-8 bg-[#FCFAF8] shadow-sm flex flex-col gap-4 md:gap-6 mt-6 md:mt-10">
+      <div className="w-10 h-10 md:w-12 md:h-12 rounded-2xl bg-[#568F73] flex items-center justify-center shrink-0">
         {icon}
       </div>
-      <h4 className="text-[#29303D] font-bold"> Atendimento Online </h4>
-      <p>
-        Sessões por videoconferência em plataforma segura. Ideal para quem busca
-        flexibilidade e conforto do próprio lar.
+      <h4 className="text-lg md:text-xl text-[#29303D] font-bold">
+        {isOnline ? "Atendimento Online" : "Atendimento Presencial"}
+      </h4>
+      <p className="text-sm md:text-base text-[#676F7E]">
+        {isOnline
+          ? "Sessões por videoconferência em plataforma segura. Ideal para quem busca flexibilidade e conforto do próprio lar."
+          : "Sessões presenciais em ambiente acolhedor e confortável. Ideal para quem prefere o contato presencial."}
       </p>
-      <ul className="flex flex-col gap-4">
-        <li className="flex items-center gap-4">
-          <div className="w-8 h-8 rounded-full bg-[#568F73]/10 flex items-center justify-center">
-            <Check className="text-[#568F73]" />
+      <ul className="flex flex-col gap-3 md:gap-4">
+        <li className="flex items-start gap-3 md:gap-4">
+          <div className="w-8 h-8 rounded-full bg-[#568F73]/10 flex items-center justify-center shrink-0 mt-0.5">
+            <Check className="text-[#568F73]" size={16} />
           </div>
-          Sessões de 50 minutos
+          <span className="text-sm md:text-base">Sessões de 50 minutos</span>
         </li>
 
-        <li className="flex gap-4">
-          <div className="w-8 h-8 rounded-full bg-[#568F73]/10 flex items-center justify-center">
-            <Check className="text-[#568F73]" />
+        <li className="flex items-start gap-3 md:gap-4">
+          <div className="w-8 h-8 rounded-full bg-[#568F73]/10 flex items-center justify-center shrink-0 mt-0.5">
+            <Check className="text-[#568F73]" size={16} />
           </div>
-          {isOnline ? "Plataforma segura e privada" : "Ambiente confortável"}
+          <span className="text-sm md:text-base">
+            {isOnline ? "Plataforma segura e privada" : "Ambiente confortável"}
+          </span>
         </li>
 
-        <li className="flex gap-4">
-          <div className="w-8 h-8 rounded-full bg-[#568F73]/10 flex items-center justify-center">
-            <Check className="text-[#568F73]" />
+        <li className="flex items-start gap-3 md:gap-4">
+          <div className="w-8 h-8 rounded-full bg-[#568F73]/10 flex items-center justify-center shrink-0 mt-0.5">
+            <Check className="text-[#568F73]" size={16} />
           </div>
-          {isOnline ? "Flexibilidade de horários" : "Localização acessível"}
+          <span className="text-sm md:text-base">
+            {isOnline ? "Flexibilidade de horários" : "Localização acessível"}
+          </span>
         </li>
 
-        <li className="flex gap-4">
-          <div className="w-8 h-8 rounded-full bg-[#568F73]/10 flex items-center justify-center">
-            <Check className="text-[#568F73]" />
+        <li className="flex items-start gap-3 md:gap-4">
+          <div className="w-8 h-8 rounded-full bg-[#568F73]/10 flex items-center justify-center shrink-0 mt-0.5">
+            <Check className="text-[#568F73]" size={16} />
           </div>
-          {isOnline ? "Acompanhamento contínuo" : "Estacionamento disponível"}
+          <span className="text-sm md:text-base">
+            {isOnline ? "Acompanhamento contínuo" : "Estacionamento disponível"}
+          </span>
         </li>
       </ul>
-      <button className="mt-4 w-full bg-[#568F73] text-white py-3 rounded-lg hover:bg-[#4A7C64] transition-colors">
+      <button className="mt-4 w-full bg-[#568F73] text-white py-3 md:py-3.5 rounded-lg hover:bg-[#4A7C64] transition-colors text-sm md:text-base font-semibold min-h-[44px]">
         {isOnline ? "Agendar Online" : "Agendar Presencial"}
       </button>
     </div>

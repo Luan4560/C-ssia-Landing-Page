@@ -12,15 +12,17 @@ import { Footer } from "./components/Footer";
 
 function App() {
   return (
-    <div className="w-full flex flex-col items-center justify-between min-h-screen  ">
+    <div className="w-full flex flex-col items-center justify-between min-h-screen overflow-x-hidden">
       <Header />
-      <HeroSection />
-      <ProfileSection />
-      <InfoSection />
-      <DepoimentsSection />
-      <HelpSection />
-      <FAQ />
-      <ContactSection />
+      <div className="w-full">
+        <HeroSection />
+        <ProfileSection />
+        <InfoSection />
+        <DepoimentsSection />
+        <HelpSection />
+        <FAQ />
+        <ContactSection />
+      </div>
       <Footer />
     </div>
   );

@@ -24,15 +24,30 @@ const depoitments = [
 
 export const DepoimentsSection = () => {
   return (
-    <section className="w-full bg-[#FCFAF8] mt-10">
-      <div className="flex flex-col items-center justify-center gap-4 py-8">
+    <section id="depoiments" className="w-full bg-[#FCFAF8] mt-8 md:mt-10">
+      <div className="flex flex-col items-center justify-center gap-4 md:gap-6 py-8 md:py-12">
         <InfoText
           title="O Que Dizem Meus Pacientes"
           description="Histórias reais de transformação e crescimento pessoal."
           badgeText="DEPOIMENTOS"
         />
 
-        <div className="w-max flex items-center justify-center gap-11 py-8 ">
+        {/* Mobile: Scroll horizontal */}
+        <div className="w-full md:hidden overflow-x-auto pb-4 px-4">
+          <div className="flex gap-4 min-w-max">
+            {depoitments.map((depoiment) => (
+              <DepoimentsCard
+                key={depoiment.description}
+                text={depoiment.description}
+                timePatiented={depoiment.timePatiented}
+                patientName={depoiment.name}
+              />
+            ))}
+          </div>
+        </div>
+
+        {/* Desktop: Grid responsivo */}
+        <div className="hidden md:grid md:grid-cols-2 lg:grid-cols-3 items-stretch justify-center gap-6 lg:gap-8 xl:gap-11 w-full max-w-7xl px-4 md:px-8 py-4 md:py-8">
           {depoitments.map((depoiment) => (
             <DepoimentsCard
               key={depoiment.description}

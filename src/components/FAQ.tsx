@@ -3,8 +3,8 @@ import AccordionItem from "./FAQAccordion";
 
 export const FAQ = () => {
   return (
-    <section className="w-full bg-[#F7F6F2] pb-16">
-      <div className=" flex flex-col items-center justify-center gap-4 py-8 mt-10 0">
+    <section id="faq" className="w-full bg-[#F7F6F2] pb-12 md:pb-16">
+      <div className="flex flex-col items-center justify-center gap-4 md:gap-6 py-8 md:py-12 mt-8 md:mt-10">
         <InfoText
           badgeText="DÚVIDAS FREQUENTES"
           title="Perguntas Frequentes"
@@ -12,7 +12,7 @@ export const FAQ = () => {
         />
       </div>
 
-      <div className="max-w-3xl mx-auto mt-8">
+      <div className="max-w-3xl mx-auto mt-6 md:mt-8 px-4 md:px-8">
         <AccordionItem title="Como funciona a primeira consulta?">
           A primeira consulta é um momento de acolhimento e conhecimento mútuo.
           Conversaremos sobre suas expectativas, histórico e principais
