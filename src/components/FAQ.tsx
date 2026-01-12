@@ -3,7 +3,7 @@ import AccordionItem from "./FAQAccordion";
 
 export const FAQ = () => {
   return (
-    <section id="faq" className="w-full bg-[#F7F6F2] pb-12 md:pb-16">
+    <section id="faq" className="w-full bg-[#F7F6F2] pb-12 md:pb-16 min-h-screen md:min-h-0">
       <div className="flex flex-col items-center justify-center gap-4 md:gap-6 py-8 md:py-12 mt-8 md:mt-10">
         <InfoText
           badgeText="DÚVIDAS FREQUENTES"

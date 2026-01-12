@@ -24,7 +24,7 @@ const depoitments = [
 
 export const DepoimentsSection = () => {
   return (
-    <section id="depoiments" className="w-full bg-[#FCFAF8] mt-8 md:mt-10">
+    <section id="depoiments" className="w-full bg-[#FCFAF8] mt-8 md:mt-10 min-h-screen md:min-h-0">
       <div className="flex flex-col items-center justify-center gap-4 md:gap-6 py-8 md:py-12">
         <InfoText
           title="O Que Dizem Meus Pacientes"

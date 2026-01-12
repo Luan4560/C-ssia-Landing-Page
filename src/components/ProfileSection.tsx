@@ -7,7 +7,7 @@ export const ProfileSection = () => {
   return (
     <section
       id="about"
-      className="w-full bg-[#F7F6F2] py-12 md:py-16 lg:py-24 mb-12 md:mb-20 lg:mb-26"
+      className="w-full bg-[#F7F6F2] py-12 md:py-16 lg:py-24 mb-12 md:mb-20 lg:mb-26 min-h-screen md:min-h-0"
     >
       <div className="max-w-7xl w-full mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-8 md:gap-12 lg:gap-16 px-4 md:px-8">
         <div className="w-full max-w-[544px] mx-auto md:mx-0 rounded-lg overflow-hidden">

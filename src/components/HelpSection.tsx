@@ -15,8 +15,11 @@ const badgesText = [
 
 export const HelpSection = () => {
   return (
-    <section id="services" className="w-full bg-[#F7F6F2]">
-      <div className="flex flex-col items-center justify-centergap-4 md:gap-6 py-8 md:py-12">
+    <section
+      id="services"
+      className="w-full bg-[#F7F6F2] min-h-screen md:min-h-0"
+    >
+      <div className="flex flex-col items-center justify-center gap-4 md:gap-6 py-8 md:py-12">
         <InfoText
           badgeText="SERVIÇOS"
           title="Como Posso Ajudar"

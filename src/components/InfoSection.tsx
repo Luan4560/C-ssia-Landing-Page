@@ -31,7 +31,7 @@ const cards = [
 
 export const InfoSection = () => {
   return (
-    <section id="approach" className="w-full bg-[#FCFAF8] ">
+    <section id="approach" className="w-full bg-[#FCFAF8] min-h-screen md:min-h-0">
       <div className="flex flex-col items-center justify-center gap-4 md:gap-6 py-8 md:py-12 lg:py-16">
         <InfoText
           title="Terapia Cognitivo-Comportamental"
