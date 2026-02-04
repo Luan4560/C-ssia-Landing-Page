@@ -27,9 +27,9 @@ export const ProfileSection = () => {
           </h3>
 
           <p className="text-sm md:text-base text-[#676F7E]">
-            Sou psicóloga clínica especializada em Terapia
-            Cognitivo-Comportamental (TCC), com formação sólida e anos de
-            experiência no atendimento a adultos e adolescentes.
+            Sou psicóloga clínica que atua na Terapia Cognitivo-Comportamental
+            (TCC), com formação sólida e anos de experiência no atendimento a
+            adultos e adolescentes.
           </p>
 
           <p className="text-sm md:text-base text-[#676F7E]">
@@ -44,8 +44,8 @@ export const ProfileSection = () => {
             desenvolver estratégias práticas para uma vida mais equilibrada.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 md:gap-6 mt-2">
-            <InfoCard number="10+" description="Anos de experiência" />
-            <InfoCard number="+500" description="Pacientes atendidos" />
+            <InfoCard number="6+" description="Anos de experiência" />
+            <InfoCard number="+100" description="Pacientes atendidos" />
           </div>
         </div>
       </div>

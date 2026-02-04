@@ -2,6 +2,17 @@ import backgroundImage from "../assets/bg-image.png";
 import { Badge } from "./Badge";
 
 export const HeroSection = () => {
+  const handleContact = () => {
+    const contactUrl = "https://wa.me/62993994571"; // Substitua pelo número de telefone real
+    window.open(contactUrl, "_blank");
+  };
+
+  const handleGoToFAQ = () => {
+    const faqSection = document.getElementById("faq");
+    if (faqSection) {
+      faqSection.scrollIntoView({ behavior: "smooth" });
+    }
+  };
   return (
     <section
       className="w-full max-w-full relative min-h-screen h-screen bg-cover bg-center bg-no-repeat m-0 p-0"
@@ -16,7 +27,7 @@ export const HeroSection = () => {
       ></div>
       <div className="relative z-10 flex items-center justify-center h-full px-4 md:px-8 lg:px-16">
         <div className="w-full max-w-4xl flex flex-col items-start justify-center gap-4 md:gap-6 p-4 md:p-8 rounded-md">
-          <Badge text="Psicóloga Clínica • CRP 00/00000" color="pink" />
+          <Badge text="Psicóloga Clínica • CRP 09/013307" color="pink" />
 
           <h1 className="font-bold text-[#29303D] text-3xl md:text-4xl lg:text-5xl xl:text-6xl leading-tight">
             Encontre equilíbrio e <br />
@@ -40,11 +51,17 @@ export const HeroSection = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-3 md:gap-4 w-full sm:w-auto">
-            <button className="bg-[#568F73] rounded-xl px-6 md:px-8 py-3 md:py-[9.5px] text-white font-semibold text-sm md:text-base hover:bg-[#4A7C64] transition-colors min-h-[44px]">
+            <button
+              onClick={() => handleContact()}
+              className="bg-[#568F73] rounded-xl px-6 md:px-8 py-3 md:py-[9.5px] text-white font-semibold text-sm md:text-base hover:bg-[#4A7C64] transition-colors min-h-[44px]"
+            >
               Agendar Consulta
             </button>
-            <button className="bg-white rounded-xl px-6 md:px-8 py-3 md:py-[9.5px] text-[#29303D] font-semibold text-sm md:text-base hover:bg-gray-50 transition-colors min-h-[44px]">
-              Conheca Mais
+            <button
+              onClick={() => handleGoToFAQ()}
+              className="bg-white rounded-xl px-6 md:px-8 py-3 md:py-[9.5px] text-[#29303D] font-semibold text-sm md:text-base hover:bg-gray-50 transition-colors min-h-[44px]"
+            >
+              Conheça Mais
             </button>
           </div>
 

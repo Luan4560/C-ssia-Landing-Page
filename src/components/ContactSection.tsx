@@ -2,6 +2,10 @@ import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { Badge } from "./Badge";
 
 export const ContactSection = () => {
+  const handleContact = () => {
+    const contactUrl = "https://wa.me/62993994571"; // Substitua pelo número de telefone real
+    window.open(contactUrl, "_blank");
+  };
   return (
     <section
       id="contact"
@@ -28,7 +32,7 @@ export const ContactSection = () => {
                 href="tel:+5562993994571"
                 className="text-base md:text-lg text-[#29303D] hover:text-[#568F73] transition-colors"
               >
-                (62) 99399-4571
+                +55 (62) 99399-4571
               </a>
             </div>
           </div>
@@ -40,10 +44,11 @@ export const ContactSection = () => {
             <div className="flex flex-col text-left">
               <p className="text-xs md:text-sm text-[#676F7E]">E-mail</p>
               <a
+                target="_blank"
                 href="mailto:contato@cassia.com.br"
                 className="text-base md:text-lg text-[#29303D] hover:text-[#568F73] transition-colors break-all"
               >
-                contato@cassia.com.br
+                cassiafer.psi@outlook.com
               </a>
             </div>
           </div>
@@ -66,7 +71,7 @@ export const ContactSection = () => {
             </div>
             <div className="flex flex-col text-left">
               <p className="text-xs md:text-sm text-[#676F7E]">
-                Horário de Funcionamento
+                Horário (Presencial e Online)
               </p>
               <p className="text-base md:text-lg text-[#29303D]">
                 Segunda a Sexta: 7h às 21h
@@ -96,7 +101,10 @@ export const ContactSection = () => {
               </p>
             </div>
 
-            <button className="w-full cursor-pointer mt-4 bg-[#FCFAF8] text-[#568F73] py-3 md:py-3.5 px-6 rounded-lg font-bold hover:opacity-90 transition-colors min-h-[44px] text-sm md:text-base flex items-center justify-center">
+            <button
+              onClick={() => handleContact()}
+              className="w-full cursor-pointer mt-4 bg-[#FCFAF8] text-[#568F73] py-3 md:py-3.5 px-6 rounded-lg font-bold hover:opacity-90 transition-colors min-h-[44px] text-sm md:text-base flex items-center justify-center"
+            >
               <MessageCircle className="inline mr-2" size={18} />
               Conversar no WhatsApp
             </button>

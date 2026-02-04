@@ -6,13 +6,13 @@ const cards = [
   {
     title: "Compreensão dos Pensamentos",
     description:
-      "Identificamos padrões depensamento automáticos queinfluenciam suas emoções ecomportamentos.",
+      "Identificamos padrões de pensamento automáticos que influenciam suas emoções e comportamentos.",
     icon: <Brain color="#FCFAF8" />,
   },
   {
     title: "Regulação Emocional",
     description:
-      "Desenvolvemos estratégias parlidar de forma saudável comemoções intensas e desafiadoras.",
+      "Desenvolvemos estratégias para lidar de forma saudável com emoções intensas e desafiadoras.",
     icon: <Heart color="#FCFAF8" />,
   },
   {
@@ -31,7 +31,10 @@ const cards = [
 
 export const InfoSection = () => {
   return (
-    <section id="approach" className="w-full bg-[#FCFAF8] min-h-screen md:min-h-0">
+    <section
+      id="approach"
+      className="w-full bg-[#FCFAF8] min-h-screen md:min-h-0"
+    >
       <div className="flex flex-col items-center justify-center gap-4 md:gap-6 py-8 md:py-12 lg:py-16">
         <InfoText
           title="Terapia Cognitivo-Comportamental"

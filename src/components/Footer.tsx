@@ -7,7 +7,7 @@ export const Footer = () => {
             Cássia Ferreira
           </strong>
           <p className="text-sm md:text-base text-[#676F7E] text-center md:text-left">
-            Psicóloga Clínica • CRP 00/00000
+            Psicóloga Clínica • CRP 09/013307
           </p>
         </div>
 

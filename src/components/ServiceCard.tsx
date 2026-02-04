@@ -5,6 +5,10 @@ interface ServiceCardProps {
 }
 
 export const ServiceCard = ({ icon, isOnline }: ServiceCardProps) => {
+  const handleContact = () => {
+    const contactUrl = "https://wa.me/62993994571"; // Substitua pelo número de telefone real
+    window.open(contactUrl, "_blank");
+  };
   return (
     <div className="w-full max-w-md md:max-w-lg lg:max-w-xl rounded-xl p-6 md:p-8 bg-[#FCFAF8] shadow-sm flex flex-col gap-4 md:gap-6 mt-6 md:mt-10">
       <div className="w-10 h-10 md:w-12 md:h-12 rounded-2xl bg-[#568F73] flex items-center justify-center shrink-0">
@@ -53,7 +57,10 @@ export const ServiceCard = ({ icon, isOnline }: ServiceCardProps) => {
           </span>
         </li>
       </ul>
-      <button className="mt-4 w-full bg-[#568F73] text-white py-3 md:py-3.5 rounded-lg hover:bg-[#4A7C64] transition-colors text-sm md:text-base font-semibold min-h-[44px]">
+      <button
+        onClick={() => handleContact()}
+        className="mt-4 w-full bg-[#568F73] text-white py-3 md:py-3.5 rounded-lg hover:bg-[#4A7C64] transition-colors text-sm md:text-base font-semibold min-h-[44px]"
+      >
         {isOnline ? "Agendar Online" : "Agendar Presencial"}
       </button>
     </div>
