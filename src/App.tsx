@@ -9,7 +9,6 @@ import { InfoSection } from "./components/InfoSection";
 import { ProfileSection } from "./components/ProfileSection";
 import { ContactSection } from "./components/ContactSection";
 import { Footer } from "./components/Footer";
-import { Analytics } from "@vercel/analytics/next";
 
 function App() {
   return (
